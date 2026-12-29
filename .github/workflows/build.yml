@@ -9,3 +9,4 @@ jobs:
         with:
           target: Win64
           path: editor-scroll-melhor
+          combine: true
