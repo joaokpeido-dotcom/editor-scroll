@@ -1,0 +1,35 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091" },
+    "version": "v1.0.0",
+    "id": "meumod.editor_scroll",
+    "name": "Editor Scroll Melhor",
+    "developer": "MeuNome",
+    "description": "Zoom constante e maior no editor. Ctrl+scroll: zoom. Shift+scroll: lados. Scroll: cima/baixo.",
+    "settings": {
+        "zoom-step": {
+            "type": "float",
+            "name": "Velocidade do zoom",
+            "description": "Quanto o zoom muda a cada passo (0.15 = 15%).",
+            "default": 0.15,
+            "min": 0.02,
+            "max": 0.5
+        },
+        "max-zoom": {
+            "type": "float",
+            "name": "Zoom maximo",
+            "description": "Limite para aproximar (o jogo normal vai ate 4).",
+            "default": 12.0,
+            "min": 4.0,
+            "max": 40.0
+        },
+        "pan-speed": {
+            "type": "float",
+            "name": "Velocidade do scroll",
+            "description": "Distancia movida a cada passo do scroll.",
+            "default": 40.0,
+            "min": 5.0,
+            "max": 200.0
+        }
+    }
+}
