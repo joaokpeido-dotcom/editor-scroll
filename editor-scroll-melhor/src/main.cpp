@@ -11,8 +11,8 @@ class $modify(ScrollEditorUI, EditorUI) {
     void zoomPasso(int direcao, CCPoint foco) {
         auto layer = m_editorLayer->m_objectLayer;
 
-        float passo = static_cast<float>(Mod::get()->getSettingValue<double>("zoom-step"));
-        float maximo = static_cast<float>(Mod::get()->getSettingValue<double>("max-zoom"));
+        float passo = static_cast<float>(Mod::get()->getSettingValue<double>("zoom-speed"));
+        float maximo = static_cast<float>(Mod::get()->getSettingValue<double>("zoom-limit"));
 
         float atual = layer->getScale();
         float fator = direcao > 0 ? 1.f + passo : 1.f / (1.f + passo);
@@ -35,7 +35,7 @@ class $modify(ScrollEditorUI, EditorUI) {
         }
 
         this->updateGridNodeSize();
-        this->moveGamelayer({0.f, 0.f});
+        this->updateSlider();
     }
 
     $override
